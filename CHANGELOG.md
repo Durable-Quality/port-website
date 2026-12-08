@@ -5,6 +5,19 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.0] - 2026-12-09
+
+### Changed
+- The popover in the hero stays open while the page scrolls instead of tucking back into the menu bar.
+- Port's menu bar item is now as tall as the theme switch, and is hidden on phones.
+- The install section leads with the Homebrew command and offers the download below it as the fallback.
+- The groups intro now reads "Port recognizes 70 frameworks, 35 services and six container engines."
+
+### Removed
+- How it works, Install and Releases links from the menu bar.
+- The `brew upgrade` line and the signing and system requirements note from the install section.
+- Releases, GitHub and Made by links from the footer, which now links only to the latest release.
+
 ## [0.1.2] - 2026-12-08
 
 ### Changed

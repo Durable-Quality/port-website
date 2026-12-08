@@ -11,7 +11,7 @@ export function App() {
   return (
     <div className="pt">
       <MenuBar scrolled={scrolled} theme={theme} onTheme={setTheme} />
-      <Hero scrolled={scrolled} />
+      <Hero />
       <Groups />
       <Install />
     </div>

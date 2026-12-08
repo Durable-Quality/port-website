@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 
-/** Whether the page has scrolled past the top. The menu bar sticks and the popover closes then. */
+/** Whether the page has scrolled past the top. The menu bar sticks then. */
 export function useScrolled(threshold = 12) {
   const [scrolled, setScrolled] = useState(false)
   useEffect(() => {

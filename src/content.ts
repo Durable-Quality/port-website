@@ -1,8 +1,5 @@
 export const links = {
-  repo: 'https://github.com/Hiccup-za/port-releases',
-  releases: 'https://github.com/Hiccup-za/port-releases/releases',
   latest: 'https://github.com/Hiccup-za/port-releases/releases/latest',
-  x: 'https://x.com/chriszeuch',
 }
 
 export const version = 'v0.1.0'

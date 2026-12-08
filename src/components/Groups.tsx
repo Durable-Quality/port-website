@@ -8,7 +8,7 @@ export function Groups() {
       <div className="container groups-inner">
         <div className="section-head">
           <h2 className="h2">Grouped by what's listening</h2>
-          <p className="lead">Port recognizes about 70 frameworks, 35 services and six container engines by name.</p>
+          <p className="lead">Port recognizes 70 frameworks, 35 services and six container engines.</p>
         </div>
         <div className="cards">
           {groups.map((group) => (
