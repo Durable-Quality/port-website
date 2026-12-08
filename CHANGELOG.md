@@ -5,6 +5,12 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.1] - 2026-12-08
+
+### Changed
+- README layout section is now a file tree with a note beside each file.
+- README intro is shorter and names Vite, React and Vercel.
+
 ## [0.1.0] - 2026-12-08
 
 ### Added
