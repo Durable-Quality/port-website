@@ -10,12 +10,7 @@ export function Install() {
       <div className="container install-inner">
         <div className="install-copy">
           <h2 className="h2">Install with Homebrew</h2>
-          <p className="install-lead">
-            Or download the app from the latest release. It's signed and notarized, and runs on macOS 14 or later, on Apple silicon or Intel.
-          </p>
-          <a className="cta install-cta" href={links.latest}>
-            Download for Mac
-          </a>
+          <p className="install-lead">Homebrew is the recommended way to install Port.</p>
         </div>
         <div className="terminal">
           <div className="terminal-bar">Terminal</div>
@@ -24,14 +19,13 @@ export function Install() {
               <span className="prompt">$</span>
               <span>brew install --cask hiccup-za/tap/port</span>
             </div>
-            <div className="terminal-line">
-              <span className="prompt">$</span>
-              <span>
-                {'brew upgrade --cask port  '}
-                <span className="comment"># to update</span>
-              </span>
-            </div>
           </div>
+        </div>
+        <div className="install-copy">
+          <p className="install-lead">Or download the app from the latest release.</p>
+          <a className="cta" href={links.latest}>
+            Download for Mac
+          </a>
         </div>
       </div>
       <footer className="footer">
@@ -42,9 +36,7 @@ export function Install() {
             <span className="footer-version">{version}</span>
           </span>
           <div className="footer-links">
-            <a className="mb" href={links.releases}>Releases</a>
-            <a className="mb" href={links.repo}>GitHub</a>
-            <a className="mb" href={links.x}>Made by @chriszeuch</a>
+            <a className="mb" href={links.latest}>Latest release</a>
           </div>
         </div>
       </footer>

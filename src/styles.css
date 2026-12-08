@@ -224,12 +224,6 @@ a:hover {
   padding: 10px 0;
 }
 
-.mb-links {
-  display: flex;
-  align-items: center;
-  gap: 4px;
-}
-
 .theme-switch {
   margin-left: auto;
   display: flex;
@@ -275,19 +269,17 @@ a:hover {
   display: flex;
   align-items: center;
   gap: 3px;
-  border-radius: 5px;
-  padding: 3px 7px;
+  box-sizing: border-box;
+  height: 30px;
+  border-radius: 8px;
+  padding: 0 7px;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
-  transition: background-color 0.2s ease;
-}
-
-.pitem.on {
   background: rgba(255, 255, 255, 0.24);
 }
 
 @media (max-width: 640px) {
-  .mb-links {
+  .pitem {
     display: none;
   }
 }
@@ -369,18 +361,9 @@ a:hover {
   padding-top: 10px;
 }
 
-/* The popover tucks back into the menu bar item as the page scrolls. */
 .pop {
   width: 100%;
   max-width: 380px;
-  transform-origin: calc(100% - 34px) -8px;
-  transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.3s ease;
-}
-
-.pop.closed {
-  transform: translateY(-28px) scale(0.1);
-  opacity: 0;
-  pointer-events: none;
 }
 
 .hero-waves {
@@ -761,10 +744,9 @@ a:hover {
   position: relative;
   padding-top: clamp(150px, 14vw, 200px);
   padding-bottom: clamp(64px, 7vw, 96px);
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr));
-  gap: 40px 72px;
-  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
 }
 
 .install-copy {
@@ -780,10 +762,6 @@ a:hover {
   line-height: 1.55;
   color: #FFFFFF;
   text-wrap: pretty;
-}
-
-.install-cta {
-  margin-top: 10px;
 }
 
 .terminal {
@@ -819,10 +797,6 @@ a:hover {
 
 .terminal-line .prompt {
   color: #90E0EF;
-}
-
-.terminal-line .comment {
-  color: #B4D3E6;
 }
 
 .footer {
@@ -880,6 +854,4 @@ a:hover {
 
 @media (prefers-reduced-motion: reduce) {
   .w1, .w2, .w3, .s1, .s2, .s3 { animation: none; }
-  .pop { transition: opacity 0.2s ease; }
-  .pop.closed { transform: none; }
 }

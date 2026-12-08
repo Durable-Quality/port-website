@@ -1,4 +1,3 @@
-import { links } from '../content'
 import type { Theme } from '../hooks'
 import { Anchor, Display, Moon, Sun } from './Icons'
 
@@ -8,8 +7,8 @@ const themes: { value: Theme; label: string; title: string; Icon: () => React.JS
   { value: 'dark', label: 'Dark theme', title: 'Dark', Icon: Moon },
 ]
 
-/** The site's nav, drawn as a macOS menu bar. Port's own item sits at the right, pressed while its
- * popover is open. */
+/** The site's nav, drawn as a macOS menu bar. Port's own item sits at the right, pressed because its
+ * popover in the hero stays open. */
 export function MenuBar({ scrolled, theme, onTheme }: { scrolled: boolean; theme: Theme; onTheme: (theme: Theme) => void }) {
   return (
     <header className={scrolled ? 'mbar stuck' : 'mbar'}>
@@ -18,11 +17,6 @@ export function MenuBar({ scrolled, theme, onTheme }: { scrolled: boolean; theme
           <Anchor size={15} />
           Port
         </a>
-        <div className="mb-links">
-          <a className="mb" href="#how">How it works</a>
-          <a className="mb" href="#install">Install</a>
-          <a className="mb" href={links.releases}>Releases</a>
-        </div>
         <div role="group" aria-label="Theme" className="theme-switch">
           {themes.map(({ value, label, title, Icon }) => (
             <button
@@ -38,7 +32,7 @@ export function MenuBar({ scrolled, theme, onTheme }: { scrolled: boolean; theme
             </button>
           ))}
         </div>
-        <span aria-hidden="true" className={scrolled ? 'pitem' : 'pitem on'}>
+        <span aria-hidden="true" className="pitem">
           <Anchor size={15} />3
         </span>
       </nav>
